@@ -3,7 +3,7 @@
 ## Opdracht 1
 
 voor de eerste opdracht moesten we progressive enhancement onderzoeken en uitleggen aan de hand van een metafoor, met het team hebben we de volgende metafoor uitgelegd:
-[https://joeribouwman25.github.io/browser-technologies-2122/](https://joeribouwman25.github.io/browser-technologies-2122/)
+https://joeribouwman25.github.io/CMD-enquete-webdev/
 
 ## Opdracht 2
 
